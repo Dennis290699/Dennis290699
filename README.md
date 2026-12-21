@@ -1,48 +1,73 @@
-# Hello! I'm Dennis290699
-![Profile Views](https://komarev.com/ghpvc/?username=Dennis290699)
+<div align="center">
 
-<img src="https://github.com/Dennis290699.png" align="right" width="300" height="300" style="border-radius: 50%;">
+# Hi, I'm Dennis Trujillo 👋
 
-Welcome to my GitHub profile. I'm passionate about programming and constantly seeking new challenges and opportunities to learn and grow in the field of technology.
+**Full Stack Software Engineer · Computer Science Senior (UCE)**  
+*Building high-performance web applications, distributed data pipelines, and AI-powered systems.*
 
-## About Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-18181b?style=for-the-badge&logo=astro&logoColor=white)](https://dennis-trujillo.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dennis-trujillo-vistin)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dennistrujillo.dev@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=Dennis290699&style=for-the-badge&color=f59e0b)](https://github.com/Dennis290699)
 
-- 🔭 I'm currently studying at [Universidad Central del Ecuador].
-- 🌱 I'm learning [Frontend and backend web design, Databases, Documentation with Markdown].
-- 👯 I'm looking to collaborate on interesting projects.
-- 💬 Ask me about: Web design (HTML, CSS, JS).
-- 📫 How to reach me: [email or any other preferred contact method (Not available yet)].
-- 😄 Pronouns: [Never mind! he/him/she/her/they/them].
-- ⚡ Fun fact: Besides technology, I'm passionate about medical sciences.
+</div>
 
-## Languages and Tools
+---
 
-Here's a list of some programming languages and tools I use:
+### About Me
 
-| | | | |
-|:---:|:---:|:---:|:---:|
-| <img src="./assets/java.png" width="30" height="30"> | <img src="./assets/html.png" width="30" height="30"> | <img src="./assets/css.png" width="30" height="30"> | <img src="./assets/javascript.png" width="30" height="30"> |
-| <img src="./assets/python.png" width="30" height="30"> | <img src="./assets/r.png" width="30" height="30"> | <img src="./assets/matlab.png" width="30" height="30"> | <img src="./assets/VS.png" width="30" height="30"> |
-| <img src="./assets/eclipse.png" width="30" height="30"> | <img src="./assets/github.png" width="30" height="30"> | <img src="./assets/git.png" width="30" height="30"> | <img src="./assets/markdown.png" width="30" height="30"> |
-| <img src="./assets/nodejs.png" width="30" height="30"> | <img src="./assets/react.png" width="30" height="30"> | <img src="./assets/sql.png" width="30" height="30"> | <img src="./assets/xampp.png" width="30" height="30"> |
+- 🎓 Final-year **Computer Science** student at **Universidad Central del Ecuador (FICA · UCE)**.
+- 💻 Focused on **Full Stack Architecture**, **Cloud & Distributed Systems**, **Applied AI**, and **High-Performance Web UIs**.
+- ☁️ **AWS Academy Graduate** (Cloud Foundations) with training in Generative AI, AI Agents, and Serverless architectures.
+- 🌎 Based in **Ecuador (UTC-5)** — Open to remote opportunities and technical collaborations.
+- ⚡ Fun fact: Outside of software engineering, I'm still fascinated by **medical sciences**.
 
-## GitHub Stats
+---
 
-| <div align="center">GitHub Statistics</div> | <div align="center">Top Languages</div> |
-|---|---|
-| <div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Dennis290699&show_icons=true"></div> | <div align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dennis290699&langs_count=6&layout=compact"></div> |
+### Tech Stack
 
-## Featured Projects
+<div align="center">
 
-Here are some of my featured projects:
+**Frontend & UI**  
+![Frontend](https://skillicons.dev/icons?i=ts,react,nextjs,astro,tailwind,vite)
 
-- [Proyect_Blimatum](https://github.com/Dennis290699/Proyect_Blimatum) - This is my first video game developed in Java. It was created as part of a holiday project.
-- [Procesamiento-de-imagenes](https://github.com/Dennis290699/Procesamiento-de-imagenes) - This repository contains code and resources related to digital image processing. It includes examples of image processing using different techniques and tools.
+**Backend, Data & Cloud**  
+![Backend & Cloud](https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,supabase,docker,aws,githubactions)
 
-Feel free to explore my repositories to learn more about my projects and contributions.
+**AI, Systems & Graphics**  
+![AI & Systems](https://skillicons.dev/icons?i=python,tensorflow,java,cs,unity,git)
 
-## Contributions
+</div>
 
-If you're interested in contributing to any of my projects, I'm open to collaborations! Don't hesitate to contact me to discuss ideas and possibilities for collaboration.
+---
 
-Thank you for visiting my GitHub profile!
+### Featured Projects
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :---: |
+| **NYC Taxi Big Data** | End-to-end distributed pipeline processing millions of Parquet trips on a containerized Hadoop/Spark cluster with a WebHDFS API and dashboard. | `PySpark` `Hadoop HDFS` `Docker` `Node.js` `Next.js` | [Code](https://github.com/Dennis290699/nyc-taxi-bigdata) |
+| **LuminaFX 3D Renderer** | Pure Java CPU 3D graphics pipeline emulating OpenGL (barycentric rasterization, Z-Buffer, Stencil Test, 4x MSAA) with automated CI/CD releases. | `Java` `Swing` `Computer Graphics` `GitHub Actions` | [Code](https://github.com/Dennis290699/TallerII-Grupal) · [Release](https://github.com/Dennis290699/TallerII-Grupal/releases/tag/v1.0.7) |
+| **Cursed Knight AI Analytics** | Fullstack playtesting telemetry hub with real-time dashboards and automated game-balance insights powered by Google Gemini AI. | `React 19` `Gemini AI SDK` `Express` `Recharts` `Zustand` | [Code](https://github.com/Dennis290699/react-ChroniclesOfTheCursedKnight) · [Live](https://react-chronicles-of-the-cursed-knig.vercel.app/) |
+| **Next AI — Species Recognition** | Computer vision web app running CNN inference directly in the browser (<150ms via WebGL) with interactive confusion matrix analytics. | `Next.js 14` `NestJS` `TensorFlow.js` `TypeScript` | [Code](https://github.com/Dennis290699/next-ai-animal-recognition) · [Live](https://next-ai-animal-recognition.vercel.app/) |
+| **Neuro-Museo** | Interactive virtual exhibition documenting neural network image reconstruction trained from scratch, with experiment persistence. | `Next.js 15` `Supabase` `Zustand` `Recharts` `Zod` | [Code](https://github.com/Dennis290699/next-neuro-museo) · [Live](https://next-neuro-museo.vercel.app/) |
+| **StreetWarm Storefront** | Headless streetwear e-commerce built with Astro Islands Architecture, strict variant validation, and 99/100 Lighthouse performance. | `Astro` `React 19` `Tailwind v4` `Zustand` `Motion` | [Code](https://github.com/Dennis290699/astro-StreetWarm) · [Live](https://astro-street-warm.vercel.app/) |
+
+> Explore all case studies, architecture breakdowns, and credentials at **[dennis-trujillo.vercel.app](https://dennis-trujillo.vercel.app/)**
+
+---
+
+### Certifications & Highlights
+
+- 🏅 **AWS Academy Graduate — Cloud Foundations** · *Amazon Web Services (AWS) Academy*
+- ☁️ **AWS Fundamentals: Cloud, Serverless & Operations** · *Commit Academy*
+- 🤖 **Generative Artificial Intelligence (40 academic hours)** · *Universidad Central del Ecuador*
+- ✨ **Master AI with Google Gemini** · *Santander Open Academy (Google Official Content)*
+
+---
+
+### GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dennis290699&show_icons=true&theme=transparent&hide_border=true&title_color=f59e0b&icon_color=f59e0b&text_color=71717a" alt="Dennis290699 GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dennis290699&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=f59e0b&text_color=71717a" alt="Dennis290699 Top Languages" />
+</div>
